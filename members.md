@@ -147,7 +147,7 @@ description: "Meet the members of Tang Zhantong's lab family - researchers, engi
           <strong>Research:</strong> Biology, Biomedical Engineering<br>
           <strong>School:</strong> Sun Yat-sen University · Guangzhou Laboratory<br>
           <strong>Email:</strong> zhantongtang@gmail.com<br>
-          <strong>Hobby:</strong> Cats, Cooking, NewJeans fan (Definitely NOT work!)
+          <strong>Hobby:</strong> Cats, Cooking (Definitely NOT work!), NewJeans fan
         </div>
       </div>
     </div>
