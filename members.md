@@ -168,20 +168,6 @@ description: "Meet the members of Tang Zhantong's lab family - researchers, engi
     </div>
   </div>
 
-  <div class="member-card">
-    <div class="member-img-wrapper">
-      <img src="/assets/images/memberhaoyu.jpg" alt="Haoyu portrait" class="member-img" loading="lazy">
-      <div class="member-overlay">
-        <div class="overlay-info">
-          <strong>Research:</strong> Atmospheric Science<br>
-          <strong>School:</strong> Ocean University of China<br>
-          <strong>Hobby:</strong> Gym, Cats, Cooking (?)
-        </div>
-      </div>
-    </div>
-    <h3 class="member-name">Haoyu</h3>
-  </div>
-
 </div>
 
 <h2 class="section-title reveal">Mascots</h2>

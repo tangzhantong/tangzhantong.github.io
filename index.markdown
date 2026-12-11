@@ -271,11 +271,6 @@ description: "Tang Zhantong's personal website - Committed to reducing dependenc
         </li>
 
         <li class="news-item">
-            <span class="news-date">2025-12-31</span>
-            <span class="news-content">Zhantong and Haoyu spent a pleasant New Year holiday in Qingdao, Shandong. Wishing everyone peace and health in the coming year!</span>
-        </li>
-
-        <li class="news-item">
             <span class="news-date">2025-12-27</span>
             <span class="news-content">Tang Zhantong attended the two-day doctoral interview at Sun Yat-sen University in Shenzhen.</span>
         </li>

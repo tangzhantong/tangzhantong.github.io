@@ -24,13 +24,6 @@ description: "A photo gallery capturing moments in science and life by Tang Zhan
 
 <div class="gallery-container reveal">
 
-  <div class="gallery-card">
-    <img src="/assets/images/shanghai_bund_haoyu_2026.jpg" class="gallery-img" alt="Tang Zhantong and Haoyu taking a selfie on the Bund in Shanghai, with the Lujiazui towers half hidden in fog across the Huangpu River" loading="lazy">
-    <div class="gallery-overlay">
-      <h3 class="gallery-title">A Foggy Day on the Bund 🌫️</h3>
-      <p class="gallery-desc">Oct 2026 | Haoyu and I went to Shanghai over the National Day holiday. Too bad about the weather: the sky was overcast and the Bund was covered in fog.</p>
-    </div>
-  </div>
 
   <div class="gallery-card">
     <img src="/assets/images/perler_beads_2026.jpg" class="gallery-img" alt="A rainbow-petalled smiling flower made of Perler beads on a pegboard, next to a finished white bead piece, on a green gingham tablecloth" loading="lazy">
@@ -88,13 +81,6 @@ description: "A photo gallery capturing moments in science and life by Tang Zhan
     </div>
   </div>
 
-  <div class="gallery-card">
-    <img src="/assets/images/haoyu_shilaoren_beach_2026.jpg" class="gallery-img" alt="Haoyu standing on the sand at Shilaoren Beach in Qingdao with the sea behind" loading="lazy">
-    <div class="gallery-overlay">
-      <h3 class="gallery-title">Shilaoren Beach 🌊</h3>
-      <p class="gallery-desc">Late May 2026 | A short weekend break after the defense — Haoyu at Shilaoren Beach, Qingdao.</p>
-    </div>
-  </div>
 
   <div class="gallery-card">
     <img src="/assets/images/xiao_qingdao_2026.jpg" class="gallery-img" alt="Tang Zhantong sitting by the rocks at Xiao Qingdao island, looking out to the sea" loading="lazy">
@@ -112,19 +98,12 @@ description: "A photo gallery capturing moments in science and life by Tang Zhan
     </div>
   </div>
 
-  <div class="gallery-card">
-    <img src="/assets/images/labor_day_linyi_2026.jpg" class="gallery-img" alt="Tang Zhantong and Haoyu celebrating Labor Day with a strawberry cake in Linyi, Shandong" loading="lazy">
-    <div class="gallery-overlay">
-      <h3 class="gallery-title">May Day in Linyi 🎂</h3>
-      <p class="gallery-desc">May 1, 2026 | Celebrating International Workers' Day with Haoyu in Linyi, Shandong.</p>
-    </div>
-  </div>
 
   <div class="gallery-card">
     <img src="/assets/images/hongshan_red_panda.jpg" class="gallery-img" alt="Red panda resting on a tree branch at Nanjing Hongshan Forest Zoo" loading="lazy">
     <div class="gallery-overlay">
       <h3 class="gallery-title">Red Panda Up There 🐼</h3>
-      <p class="gallery-desc">Apr 5, 2026 | Qingming holiday at Nanjing Hongshan Forest Zoo with my partner. Can you spot the little red panda hiding up in the tree?</p>
+      <p class="gallery-desc">Apr 5, 2026 | Qingming holiday at Nanjing Hongshan Forest Zoo. Can you spot the little red panda hiding up in the tree?</p>
     </div>
   </div>
 
@@ -144,19 +123,12 @@ description: "A photo gallery capturing moments in science and life by Tang Zhan
     </div>
   </div>
 
-  <div class="gallery-card">
-    <img src="/assets/images/pic_haoyu_cat.jpg" class="gallery-img" alt="Haoyu playing with cats at a cat cafe" loading="lazy">
-    <div class="gallery-overlay">
-      <h3 class="gallery-title">Cat Cafe Time</h3>
-      <p class="gallery-desc">Jan 2026 | We visit cat cafes almost every trip, cats are the elves of the world.</p>
-    </div>
-  </div>
 
   <div class="gallery-card">
     <img src="/assets/images/banner1.jpg" class="gallery-img" alt="Qingdao Underwater World sharks swimming" loading="lazy">
     <div class="gallery-overlay">
       <h3 class="gallery-title">Qingdao Underwater World</h3>
-      <p class="gallery-desc">Jan 2026 | At the beginning of the new year, Haoyu and I visited Qingdao Underwater World. I love the sea.</p>
+      <p class="gallery-desc">Jan 2026 | At the beginning of the new year, I visited Qingdao Underwater World. I love the sea.</p>
     </div>
   </div>
 
