@@ -183,18 +183,4 @@ description: "Meet the members of Tang Zhantong's lab family - researchers, engi
     <h3 class="member-name">Dabao</h3>
   </div>
 
-  <div class="member-card">
-    <div class="member-img-wrapper">
-      <img src="/assets/images/songrong_0126.jpg" alt="Songrong the cat mascot" class="member-img" loading="lazy">
-      <div class="member-overlay">
-        <div class="overlay-info">
-          <strong>Position:</strong> Mascot<br>
-          <strong>School:</strong> Ocean University of China<br>
-          <strong>Personality:</strong> Clingy (Super!)
-        </div>
-      </div>
-    </div>
-    <h3 class="member-name">Songrong</h3>
-  </div>
-
 </div>

@@ -108,14 +108,6 @@ description: "A photo gallery capturing moments in science and life by Tang Zhan
   </div>
 
   <div class="gallery-card">
-    <img src="/assets/images/songrong_0126.jpg" class="gallery-img" alt="Songrong the cat going home after boarding" loading="lazy">
-    <div class="gallery-overlay">
-      <h3 class="gallery-title">Going Home~</h3>
-      <p class="gallery-desc">Jan 25, 2026 | Songrong ended his month-long boarding life. Bless. (Grown up a bit hehe)</p>
-    </div>
-  </div>
-
-  <div class="gallery-card">
     <img src="/assets/images/dabao_new_bed.jpg" class="gallery-img" alt="Dabao the cat in his new warm bed" loading="lazy">
     <div class="gallery-overlay">
       <h3 class="gallery-title">New Bedroom 😌</h3>
