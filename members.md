@@ -59,7 +59,7 @@ description: "Meet the members of Tang Zhantong's lab family - researchers, engi
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 16px;
+    padding: 12px;
     box-sizing: border-box;
     overflow: auto;
 }
@@ -70,8 +70,8 @@ description: "Meet the members of Tang Zhantong's lab family - researchers, engi
 
 .member-overlay .overlay-info {
     color: #fff;
-    font-size: 13px;
-    line-height: 1.8;
+    font-size: 12px;
+    line-height: 1.5;
     text-align: left;
 }
 
@@ -146,6 +146,8 @@ description: "Meet the members of Tang Zhantong's lab family - researchers, engi
           <strong>Research:</strong> Biology, Biomedical Engineering<br>
           <strong>School:</strong> Sun Yat-sen University · Guangzhou Laboratory<br>
           <strong>Email:</strong> zhantongtang@gmail.com<br>
+          tang_zhantong@gzlab.ac.cn<br>
+          tangzht5@sysu.edu.cn<br>
           <strong>Hobby:</strong> Cats, Cooking (Definitely NOT work!), NewJeans fan
         </div>
       </div>

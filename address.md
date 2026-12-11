@@ -138,7 +138,9 @@ description: "Contact Tang Zhantong — Guangzhou Laboratory and Sun Yat-sen Uni
         <div class="info-group">
             <span class="info-label">Email</span>
             <div class="info-value">
-                <a href="mailto:zhantongtang@gmail.com" class="mail-link">zhantongtang@gmail.com</a>
+                <a href="mailto:zhantongtang@gmail.com" class="mail-link">zhantongtang@gmail.com</a><br>
+                <a href="mailto:tang_zhantong@gzlab.ac.cn" class="mail-link">tang_zhantong@gzlab.ac.cn</a><br>
+                <a href="mailto:tangzht5@sysu.edu.cn" class="mail-link">tangzht5@sysu.edu.cn</a>
             </div>
         </div>
 
