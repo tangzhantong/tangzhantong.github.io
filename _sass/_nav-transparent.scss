@@ -51,6 +51,15 @@
     filter: none;
 }
 
+/* Logo 旁的名字：深色背景下反白，滚动后恢复品牌色 */
+.header-white .logo-text {
+    color: #ffffff;
+}
+
+.page-has-hero header.site-header.scrolled .logo-text {
+    color: #164E5A;
+}
+
 .header-white .site-nav .menu-icon svg path {
     fill: #ffffff !important;
 }

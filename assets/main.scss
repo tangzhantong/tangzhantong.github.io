@@ -110,6 +110,21 @@ img {
   opacity: 0.7;
 }
 
+/* Name next to the logo */
+.logo-text {
+  margin-left: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  color: #164E5A;
+  white-space: nowrap;
+  transition: opacity 0.2s ease;
+}
+
+.site-logo:hover .logo-text {
+  opacity: 0.7;
+}
+
 /* Custom cursors removed: use native system cursors (Apple convention) */
 
 .cat-header-logo {
