@@ -10,6 +10,8 @@ description: "A photo gallery capturing moments in science and life by Tang Zhan
 <style>
 /* === Gallery 页面专用样式 === */
 /* gallery-container / gallery-card 等已在 _responsive.scss 中定义 */
+/* 按人像 / 动物 / 风景 / 其他分组，组间以细线区分 */
+.gallery-container + .gallery-container { border-top: 1px solid #e5e5e5; padding-top: 60px; }
 </style>
 
 <div class="hero-wrapper">
@@ -23,39 +25,6 @@ description: "A photo gallery capturing moments in science and life by Tang Zhan
 <!-- Removed decorative slogan: let photos speak for themselves -->
 
 <div class="gallery-container reveal">
-
-
-  <div class="gallery-card">
-    <img src="/assets/images/perler_beads_2026.jpg" class="gallery-img" alt="A rainbow-petalled smiling flower made of Perler beads on a pegboard, next to a finished white bead piece, on a green gingham tablecloth" loading="lazy">
-    <div class="gallery-overlay">
-      <h3 class="gallery-title">Hooked on Perler Beads 🎨</h3>
-      <p class="gallery-desc">Oct 2026 | Perler beads (拼豆) are a new craze among young people here. I tried it and now I can't stop.</p>
-    </div>
-  </div>
-
-  <div class="gallery-card">
-    <img src="/assets/images/sysu_shenzhen_main_building_2026.jpg" class="gallery-img" alt="The red-brick main building of Sun Yat-sen University's Shenzhen campus behind the stone sign reading 中山大學 / Sun Yat-sen University" loading="lazy">
-    <div class="gallery-overlay">
-      <h3 class="gallery-title">Sun Yat-sen University, Shenzhen 🏛️</h3>
-      <p class="gallery-desc">Sep 4, 2026 | My parents came with me to the Shenzhen campus of Sun Yat-sen University, where I will spend the next six months on doctoral coursework.</p>
-    </div>
-  </div>
-
-  <div class="gallery-card">
-    <img src="/assets/images/sysu_shenzhen_campus_2026.jpg" class="gallery-img" alt="Tiered red-brick building with a dark conical roof on the Shenzhen campus of Sun Yat-sen University, with wooded hills behind" loading="lazy">
-    <div class="gallery-overlay">
-      <h3 class="gallery-title">Around the New Campus 🌳</h3>
-      <p class="gallery-desc">Sep 4, 2026 | Red brick and arched windows against the hills — a first walk around the Shenzhen campus.</p>
-    </div>
-  </div>
-
-  <div class="gallery-card">
-    <img src="/assets/images/hongkong_victoria_harbour_2026.jpg" class="gallery-img" alt="Victoria Harbour at night, with the lit skyline of Hong Kong Island reflected in the water" loading="lazy">
-    <div class="gallery-overlay">
-      <h3 class="gallery-title">Victoria Harbour at Night 🌃</h3>
-      <p class="gallery-desc">Sep 2, 2026 | In Hong Kong with my parents. We walked along the Tsim Sha Tsui waterfront after dark and watched the skyline across the harbour — the city at its busiest.</p>
-    </div>
-  </div>
 
   <div class="gallery-card">
     <img src="/assets/images/hongkong_mongkok_2026.jpg" class="gallery-img" alt="Tang Zhantong standing beside the red tiled pillar marking Mong Kok station on the Hong Kong MTR" loading="lazy">
@@ -74,15 +43,6 @@ description: "A photo gallery capturing moments in science and life by Tang Zhan
   </div>
 
   <div class="gallery-card">
-    <img src="/assets/images/guangzhou_lab_bioisland_2026.jpg" class="gallery-img" alt="Guangzhou Laboratory building lit up at dusk on International Bio-Island, seen across the park lake" loading="lazy">
-    <div class="gallery-overlay">
-      <h3 class="gallery-title">Guangzhou Lab @ Bio-Island 🔬</h3>
-      <p class="gallery-desc">Jun 2026 | Guangzhou Laboratory sits on International Bio-Island. My desk is in Building B. The road ahead is tough — but stay passionate and keep going!</p>
-    </div>
-  </div>
-
-
-  <div class="gallery-card">
     <img src="/assets/images/xiao_qingdao_2026.jpg" class="gallery-img" alt="Tang Zhantong sitting by the rocks at Xiao Qingdao island, looking out to the sea" loading="lazy">
     <div class="gallery-overlay">
       <h3 class="gallery-title">Xiao Qingdao 🏝️</h3>
@@ -98,6 +58,17 @@ description: "A photo gallery capturing moments in science and life by Tang Zhan
     </div>
   </div>
 
+  <div class="gallery-card">
+    <img src="/assets/images/cell_exp.jpg" class="gallery-img" alt="Cell experiment under microscope" loading="lazy">
+    <div class="gallery-overlay">
+      <h3 class="gallery-title">Cell Experiment...</h3>
+      <p class="gallery-desc">Sep 2024 | After 6 months of basic experiments, I finally started cell experiments, excited and careful.</p>
+    </div>
+  </div>
+
+</div>
+
+<div class="gallery-container reveal">
 
   <div class="gallery-card">
     <img src="/assets/images/hongshan_red_panda.jpg" class="gallery-img" alt="Red panda resting on a tree branch at Nanjing Hongshan Forest Zoo" loading="lazy">
@@ -114,7 +85,6 @@ description: "A photo gallery capturing moments in science and life by Tang Zhan
       <p class="gallery-desc">Jan 2026 | The winter in the north is cold, parents prepared a new little house for Dabao (kneading...)</p>
     </div>
   </div>
-
 
   <div class="gallery-card">
     <img src="/assets/images/banner1.jpg" class="gallery-img" alt="Qingdao Underwater World sharks swimming" loading="lazy">
@@ -149,22 +119,6 @@ description: "A photo gallery capturing moments in science and life by Tang Zhan
   </div>
 
   <div class="gallery-card">
-    <img src="/assets/images/banner2.jpg" class="gallery-img" alt="Nanjing Xuanwu Lake cherry blossom trip" loading="lazy">
-    <div class="gallery-overlay">
-      <h3 class="gallery-title">Xuanwu Lake Trip</h3>
-      <p class="gallery-desc">Apr 2025 | Nanjing in cherry blossom season is beautiful (don't miss it around Qingming Festival!).</p>
-    </div>
-  </div>
-
-  <div class="gallery-card">
-    <img src="/assets/images/banner4.jpg" class="gallery-img" alt="Moganshan homestay cozy scene" loading="lazy">
-    <div class="gallery-overlay">
-      <h3 class="gallery-title">Moganshan Homestay</h3>
-      <p class="gallery-desc">Apr 2024 | Playing in Moganshan, little warmth in the homestay.</p>
-    </div>
-  </div>
-
-  <div class="gallery-card">
     <img src="/assets/images/sister_rabbit.jpg" class="gallery-img" alt="Labmate's cute rabbit visiting the lab" loading="lazy">
     <div class="gallery-overlay">
       <h3 class="gallery-title">Little Rabbit</h3>
@@ -173,26 +127,10 @@ description: "A photo gallery capturing moments in science and life by Tang Zhan
   </div>
 
   <div class="gallery-card">
-    <img src="/assets/images/cell_exp.jpg" class="gallery-img" alt="Cell experiment under microscope" loading="lazy">
-    <div class="gallery-overlay">
-      <h3 class="gallery-title">Cell Experiment...</h3>
-      <p class="gallery-desc">Sep 2024 | After 6 months of basic experiments, I finally started cell experiments, excited and careful.</p>
-    </div>
-  </div>
-
-  <div class="gallery-card">
     <img src="/assets/images/baby_dabao.jpg" class="gallery-img" alt="Baby Dabao kitten with different coat color" loading="lazy">
     <div class="gallery-overlay">
       <h3 class="gallery-title">Baby Dabao</h3>
       <p class="gallery-desc">Jun 2024 | I adopted Dabao. Is the coat color different from the future?</p>
-    </div>
-  </div>
-
-  <div class="gallery-card">
-    <img src="/assets/images/lab_western.jpg" class="gallery-img" alt="Western Blot protein transfer in lab" loading="lazy">
-    <div class="gallery-overlay">
-      <h3 class="gallery-title">Western Blot</h3>
-      <p class="gallery-desc">2024 | Successfully transferring protein from Gel to Membrane gave me a sense of accomplishment.</p>
     </div>
   </div>
 
@@ -213,6 +151,58 @@ description: "A photo gallery capturing moments in science and life by Tang Zhan
   </div>
 
   <div class="gallery-card">
+    <img src="/assets/images/seu_sipailou_campus_doudou.jpg" class="gallery-img" alt="Doudou the campus cat at SEU Sipailou" loading="lazy">
+    <div class="gallery-overlay">
+      <h3 class="gallery-title">Doudou</h3>
+      <p class="gallery-desc">Top stream of Sipailou - Doudou, adopted now, bless!</p>
+    </div>
+  </div>
+
+</div>
+
+<div class="gallery-container reveal">
+
+  <div class="gallery-card">
+    <img src="/assets/images/sysu_shenzhen_main_building_2026.jpg" class="gallery-img" alt="The red-brick main building of Sun Yat-sen University's Shenzhen campus behind the stone sign reading 中山大學 / Sun Yat-sen University" loading="lazy">
+    <div class="gallery-overlay">
+      <h3 class="gallery-title">Sun Yat-sen University, Shenzhen 🏛️</h3>
+      <p class="gallery-desc">Sep 4, 2026 | My parents came with me to the Shenzhen campus of Sun Yat-sen University, where I will spend the next six months on doctoral coursework.</p>
+    </div>
+  </div>
+
+  <div class="gallery-card">
+    <img src="/assets/images/sysu_shenzhen_campus_2026.jpg" class="gallery-img" alt="Tiered red-brick building with a dark conical roof on the Shenzhen campus of Sun Yat-sen University, with wooded hills behind" loading="lazy">
+    <div class="gallery-overlay">
+      <h3 class="gallery-title">Around the New Campus 🌳</h3>
+      <p class="gallery-desc">Sep 4, 2026 | Red brick and arched windows against the hills — a first walk around the Shenzhen campus.</p>
+    </div>
+  </div>
+
+  <div class="gallery-card">
+    <img src="/assets/images/hongkong_victoria_harbour_2026.jpg" class="gallery-img" alt="Victoria Harbour at night, with the lit skyline of Hong Kong Island reflected in the water" loading="lazy">
+    <div class="gallery-overlay">
+      <h3 class="gallery-title">Victoria Harbour at Night 🌃</h3>
+      <p class="gallery-desc">Sep 2, 2026 | In Hong Kong with my parents. We walked along the Tsim Sha Tsui waterfront after dark and watched the skyline across the harbour — the city at its busiest.</p>
+    </div>
+  </div>
+
+  <div class="gallery-card">
+    <img src="/assets/images/guangzhou_lab_bioisland_2026.jpg" class="gallery-img" alt="Guangzhou Laboratory building lit up at dusk on International Bio-Island, seen across the park lake" loading="lazy">
+    <div class="gallery-overlay">
+      <h3 class="gallery-title">Guangzhou Lab @ Bio-Island 🔬</h3>
+      <p class="gallery-desc">Jun 2026 | Guangzhou Laboratory sits on International Bio-Island. My desk is in Building B. The road ahead is tough — but stay passionate and keep going!</p>
+    </div>
+  </div>
+
+  <div class="gallery-card">
+    <img src="/assets/images/banner2.jpg" class="gallery-img" alt="Nanjing Xuanwu Lake cherry blossom trip" loading="lazy">
+    <div class="gallery-overlay">
+      <h3 class="gallery-title">Xuanwu Lake Trip</h3>
+      <p class="gallery-desc">Apr 2025 | Nanjing in cherry blossom season is beautiful (don't miss it around Qingming Festival!).</p>
+    </div>
+  </div>
+
+  <div class="gallery-card">
     <img src="/assets/images/seu.jpg" class="gallery-img" alt="Southeast University Sipailou Campus auditorium" loading="lazy">
     <div class="gallery-overlay">
       <h3 class="gallery-title">SEU Auditorium</h3>
@@ -229,14 +219,6 @@ description: "A photo gallery capturing moments in science and life by Tang Zhan
   </div>
 
   <div class="gallery-card">
-    <img src="/assets/images/shiyigong.jpg" class="gallery-img" alt="Professor Shi Yigong giving lecture" loading="lazy">
-    <div class="gallery-overlay">
-      <h3 class="gallery-title">Prof. Shi Yigong's Lecture</h3>
-      <p class="gallery-desc">Jan 2024 | Lucky to grab a ticket for Prof. Shi Yigong's lecture, even at Jiulonghu Campus. I am full of interest in biology!</p>
-    </div>
-  </div>
-
-  <div class="gallery-card">
     <img src="/assets/images/seu_sipailou_campus_snow.jpg" class="gallery-img" alt="SEU Sipailou Campus covered in snow" loading="lazy">
     <div class="gallery-overlay">
       <h3 class="gallery-title">SEU Snow</h3>
@@ -244,11 +226,39 @@ description: "A photo gallery capturing moments in science and life by Tang Zhan
     </div>
   </div>
 
+</div>
+
+<div class="gallery-container reveal">
+
   <div class="gallery-card">
-    <img src="/assets/images/seu_sipailou_campus_doudou.jpg" class="gallery-img" alt="Doudou the campus cat at SEU Sipailou" loading="lazy">
+    <img src="/assets/images/perler_beads_2026.jpg" class="gallery-img" alt="A rainbow-petalled smiling flower made of Perler beads on a pegboard, next to a finished white bead piece, on a green gingham tablecloth" loading="lazy">
     <div class="gallery-overlay">
-      <h3 class="gallery-title">Doudou</h3>
-      <p class="gallery-desc">Top stream of Sipailou - Doudou, adopted now, bless!</p>
+      <h3 class="gallery-title">Hooked on Perler Beads 🎨</h3>
+      <p class="gallery-desc">Oct 2026 | Perler beads (拼豆) are a new craze among young people here. I tried it and now I can't stop.</p>
+    </div>
+  </div>
+
+  <div class="gallery-card">
+    <img src="/assets/images/banner4.jpg" class="gallery-img" alt="Moganshan homestay cozy scene" loading="lazy">
+    <div class="gallery-overlay">
+      <h3 class="gallery-title">Moganshan Homestay</h3>
+      <p class="gallery-desc">Apr 2024 | Playing in Moganshan, little warmth in the homestay.</p>
+    </div>
+  </div>
+
+  <div class="gallery-card">
+    <img src="/assets/images/lab_western.jpg" class="gallery-img" alt="Western Blot protein transfer in lab" loading="lazy">
+    <div class="gallery-overlay">
+      <h3 class="gallery-title">Western Blot</h3>
+      <p class="gallery-desc">2024 | Successfully transferring protein from Gel to Membrane gave me a sense of accomplishment.</p>
+    </div>
+  </div>
+
+  <div class="gallery-card">
+    <img src="/assets/images/shiyigong.jpg" class="gallery-img" alt="Professor Shi Yigong giving lecture" loading="lazy">
+    <div class="gallery-overlay">
+      <h3 class="gallery-title">Prof. Shi Yigong's Lecture</h3>
+      <p class="gallery-desc">Jan 2024 | Lucky to grab a ticket for Prof. Shi Yigong's lecture, even at Jiulonghu Campus. I am full of interest in biology!</p>
     </div>
   </div>
 
