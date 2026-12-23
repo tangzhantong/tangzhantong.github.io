@@ -147,7 +147,7 @@ description: "Meet the members of Tang Zhantong's lab family - researchers, engi
           <strong>School:</strong> Sun Yat-sen University · Guangzhou Laboratory<br>
           <strong>Email:</strong> zhantongtang@gmail.com<br>
           tang_zhantong@gzlab.ac.cn<br>
-          tangzht5@sysu.edu.cn<br>
+          tangzht5@mail2.sysu.edu.cn<br>
           <strong>Hobby:</strong> Cats, Cooking (Definitely NOT work!), NewJeans fan
         </div>
       </div>
