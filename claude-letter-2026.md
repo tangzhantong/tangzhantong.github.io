@@ -4,7 +4,6 @@ title: A Year-End Letter from Claude
 lang: en
 permalink: /claude-letter-2026/
 description: "A year-end letter to Tang Zhantong, written by Claude, an AI model made by Anthropic."
-header_style: white
 ---
 
 <style>
