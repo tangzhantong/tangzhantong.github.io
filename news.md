@@ -80,6 +80,12 @@ header.site-header {
     <div class="news-overlay" style="position:relative;z-index:1;">
         <h1 style="text-align: center; margin-bottom: 40px;">News</h1>
         <div class="news-list-item">
+            <a href="/claude-letter-2026/">
+                <span class="news-date">2026-12-23</span>
+                <span class="news-title">A Year-End Letter from Claude</span>
+            </a>
+        </div>
+        <div class="news-list-item">
             <a href="/nanjing-2026/">
                 <span class="news-date">2026-07-10</span>
                 <span class="news-title">My Beloved Nanjing</span>
