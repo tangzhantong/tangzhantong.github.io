@@ -3,7 +3,6 @@ layout: default
 title: My Beloved Nanjing
 lang: en
 permalink: /nanjing-2026/
-header_style: white
 ---
 
 <style>
@@ -197,7 +196,7 @@ header_style: white
         <div class="nanjing-dots" aria-label="照片导航"></div>
     </div>
 
-    <a href="/news/" class="back-link">← Back to News</a>
+    <a href="/news/" class="back-link">← Back to Notes</a>
 </div>
 
 <script>

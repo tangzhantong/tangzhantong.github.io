@@ -1,6 +1,6 @@
 ---
 layout: default
-title: News
+title: Notes
 lang: en
 permalink: /news/
 header_style: white
@@ -78,7 +78,7 @@ header.site-header {
 <div class="news-page-container">
     <video autoplay muted loop playsinline style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:0;" poster="/assets/video/bg_poster.jpg" preload="none"><source src="/assets/video/bg.mp4" type="video/mp4"></video>
     <div class="news-overlay" style="position:relative;z-index:1;">
-        <h1 style="text-align: center; margin-bottom: 40px;">News</h1>
+        <h1 style="text-align: center; margin-bottom: 40px;">Notes</h1>
         <div class="news-list-item">
             <a href="/claude-letter-2026/">
                 <span class="news-date">2026-12-23</span>
